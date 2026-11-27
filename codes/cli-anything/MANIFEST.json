@@ -1,0 +1,166 @@
+{
+  "title": "CLI-Anything 实测配套材料",
+  "post": "CLI-Anything：让 AI 用命令行驱动专业软件",
+  "author": "丁闪闪 (连享会)",
+  "measured": "2026-11-27",
+  "env": {
+    "os": "Windows 11",
+    "ffmpeg": "9.1",
+    "libreoffice": "26.8.3.1",
+    "powershell": "7.6.4",
+    "python": "3.12.16",
+    "zotero": "10.0.8"
+  },
+  "timings": {
+    "pip install cli-anything-hub": "2.9 s",
+    "cli-hub install libreoffice": "16.4 s",
+    "winget LibreOffice": "150.3 s",
+    "docx->pdf 5 份 (CLI)": "59.0 s",
+    "docx->pdf 5 份 (soffice)": "7.0 s",
+    "生成讲义并导出": "6.0 s",
+    "docx cite": "0.6 s",
+    "转写 303 秒音频": "9.8 s"
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 38,
+      "sha256": "3544132d1dd4ef9aba93f7308490f9ba1de561cbdf3e351caf4d3790266aac9d"
+    },
+    {
+      "path": "audio/CLI-anything-hub-test-voice-20261127_152748.mp3",
+      "bytes": 4852661,
+      "sha256": "eb4016035247064431ec1abae88514962bde886dd11c5bf5897e237bf31d8c88"
+    },
+    {
+      "path": "audio/out/dialogue.srt",
+      "bytes": 6151,
+      "sha256": "0ae4f156a9f0615b4f92a4bc046653bacfb4e1410baa1369f782ce9c23721abe"
+    },
+    {
+      "path": "audio/out/dialogue.txt",
+      "bytes": 2719,
+      "sha256": "9c622537d80e88c936ccc98fd0206f9a1781eca16de028971345e90f112fff62"
+    },
+    {
+      "path": "lecture/lecture.lo-cli.json",
+      "bytes": 937,
+      "sha256": "e9fc4163f6097dd27f9bf12eb385f530db14af60c4555f8edf7cc612059de94e"
+    },
+    {
+      "path": "lecture/lecture.pdf",
+      "bytes": 25162,
+      "sha256": "89f43e4e40220372dafcfe7c01ef7bfd64c6e70c7a34f114dc9ec4742e850054"
+    },
+    {
+      "path": "out-cli/doc1.pdf",
+      "bytes": 31761,
+      "sha256": "43a952a2a2a50413028c322a0d5044f46fe9c3e5cd2e25e3da7d1cd3a3695ea8"
+    },
+    {
+      "path": "out-cli/doc2.pdf",
+      "bytes": 31762,
+      "sha256": "2e1ab3e109a60557b6e74773c415c3afbda1d145d73072610f57fc96f21a4dba"
+    },
+    {
+      "path": "out-cli/doc3.pdf",
+      "bytes": 31986,
+      "sha256": "b5cfa4fbe142a0377453dc5a1be84a9568a0f072d09f33261bd9adb6fc5ab700"
+    },
+    {
+      "path": "out-cli/doc4.pdf",
+      "bytes": 31889,
+      "sha256": "6bfa1b8d496b6fafc2bed3bba8cc389788d0df31cd04bdc7b83c7ff9e8694c96"
+    },
+    {
+      "path": "out-cli/doc5.pdf",
+      "bytes": 31945,
+      "sha256": "a05a0672af3bea3607d282febdd507bcaf2cf4bde75c20d3def308148775c599"
+    },
+    {
+      "path": "out-direct/doc1.pdf",
+      "bytes": 52445,
+      "sha256": "66b146a135083e466e1f3bcaa6633d2443a8fec4463937eaf9a6b6a629c054c9"
+    },
+    {
+      "path": "out-direct/doc2.pdf",
+      "bytes": 52451,
+      "sha256": "45de00c016809cc1f87c8a0bfae95752fbf36c65929102e6d560d5b3b57f43fd"
+    },
+    {
+      "path": "out-direct/doc3.pdf",
+      "bytes": 52570,
+      "sha256": "f077f4c4319a8672237d609d19c691e67af6c540b524f4a8065ab8a924b9b748"
+    },
+    {
+      "path": "out-direct/doc4.pdf",
+      "bytes": 52479,
+      "sha256": "dceff00e1dc1acbc89bffe3bea51d6bdf7ea7f0fcd591327d00562b278b0e39b"
+    },
+    {
+      "path": "out-direct/doc5.pdf",
+      "bytes": 52491,
+      "sha256": "98ada41ec50efe27a4ba91789a4c822fc22acec0f6111a9f6d5e84ed3b0b4796"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3670,
+      "sha256": "31e5023221ad9a6f6e5cd314a5078e72065d31b89e28e3a0f85194839f6d65d9"
+    },
+    {
+      "path": "sample-docs/doc1.docx",
+      "bytes": 36944,
+      "sha256": "3f42cb7a77975c0122dc1fe92db4383b1f0cef8786788c8f84922faa4a8b9d60"
+    },
+    {
+      "path": "sample-docs/doc2.docx",
+      "bytes": 36944,
+      "sha256": "198a4ba4821a47ce79479ec60a741e09e985e89d1c3fe5469392d06217a7657b"
+    },
+    {
+      "path": "sample-docs/doc3.docx",
+      "bytes": 36944,
+      "sha256": "deec0daf2fd1fd5d766b5779f8c3e88705cc4b920114f6fa072d9421d8b3ca12"
+    },
+    {
+      "path": "sample-docs/doc4.docx",
+      "bytes": 36944,
+      "sha256": "646b5ebb8040c9ec0f824da124174f61a6a1bb929cbe260979600ec9f41cc623"
+    },
+    {
+      "path": "sample-docs/doc5.docx",
+      "bytes": 36945,
+      "sha256": "d174ec1bee62e37ac267fdbaa4d6f934e1acab9cf7a818ecc2ac9896fee8dc07"
+    },
+    {
+      "path": "scripts/build-lecture.ps1",
+      "bytes": 1135,
+      "sha256": "42b01f6ecc31b632ac0f2beecb97512b857040d552c1f6e93b348ca6568b5cc2"
+    },
+    {
+      "path": "scripts/convert-docx-to-pdf-cli.ps1",
+      "bytes": 1136,
+      "sha256": "eccf8e8ed3be4ddda4a0c1426f1436712819df7aed44bdd4c2977f9cddd23b2e"
+    },
+    {
+      "path": "scripts/convert-docx-to-pdf-soffice.ps1",
+      "bytes": 1309,
+      "sha256": "0d48d35df3862714394c47b7e70805ac964ac5d290a45f6dbfcf7bc75568b2b5"
+    },
+    {
+      "path": "scripts/transcribe.ps1",
+      "bytes": 1540,
+      "sha256": "52dd94b1af430ec9ea9aa008567b19f83a49a43fde53d2cf9271651432d7d759"
+    },
+    {
+      "path": "zotero/draft-cited.docx",
+      "bytes": 36760,
+      "sha256": "4260610718b8c2fa01153401929d8da198ef0d63b899f259dea1cb4a89033b68"
+    },
+    {
+      "path": "zotero/draft.docx",
+      "bytes": 36815,
+      "sha256": "895ce98d36761a9bfb4345b1f776a282cfddc23d861e5e771661f84a5938a6cf"
+    }
+  ]
+}
