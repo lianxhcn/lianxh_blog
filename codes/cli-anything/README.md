@@ -105,4 +105,4 @@ pwsh .\transcribe.ps1
 
 ---
 
-作者：丁闪闪 (连享会)，<lianxhcn@163.com>
+作者：艾米丽 (连享会)，<lianxhcn@163.com>
